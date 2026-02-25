@@ -1,0 +1,33 @@
+.reset {
+    margin-top: 15px;
+    padding: 10px 16px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background: #ff9800;
+    color: white;
+    cursor: pointer;
+}
+
+.reset:hover {
+    background: #fb8c00;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .buttons button {
+        width: 80%;
+        margin: auto;
+    }
+
+    .scoreboard {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
